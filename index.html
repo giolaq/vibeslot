@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Vibe Coding: Roll for your Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">Vibe Coding:<br>Roll for your Challenge</h1>
+
+        <div class="slot-machine">
+            <div class="machine-frame">
+                <div class="slots-container">
+                    <!-- Core Project Slot -->
+                    <div class="slot-column">
+                        <div class="slot-header">The Core<br>Project</div>
+                        <div class="slot-window">
+                            <div class="reel" id="reel1">
+                                <div class="symbol">Random quote generator</div>
+                                <div class="symbol">A Mad Libs story generator</div>
+                                <div class="symbol">Simple rock-paper-scissors game</div>
+                                <div class="symbol">Simple calculator</div>
+                                <div class="symbol">Magic 8 ball app</div>
+                                <div class="symbol">To-Do List App</div>
+                                <div class="symbol">A text adventure game</div>
+                                <div class="symbol">A personal fortune cookie generator</div>
+                                <div class="symbol">A weather predictor</div>
+                                <div class="symbol">An acronym generator</div>
+                                <div class="symbol">A time-telling app</div>
+                                <div class="symbol">A personalized compliment generator</div>
+                                <div class="symbol">A simple quiz/trivia game</div>
+                                <div class="symbol">A simple timer/stopwatch</div>
+                                <div class="symbol">An anagram solver</div>
+                                <div class="symbol">A countdown to a major holiday</div>
+                                <div class="symbol">A motivation poster generator</div>
+                                <div class="symbol">A music recommender</div>
+                                <div class="symbol">A recipe converter</div>
+                                <div class="symbol">A basic expense tracker</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Theme/Style Slot -->
+                    <div class="slot-column">
+                        <div class="slot-header">Theme/Style</div>
+                        <div class="slot-window">
+                            <div class="reel" id="reel2">
+                                <div class="symbol">...with a medieval fantasy theme</div>
+                                <div class="symbol">...as if it were a rock concert</div>
+                                <div class="symbol">...with pixel art aesthetics</div>
+                                <div class="symbol">...in the style of an old arcade game</div>
+                                <div class="symbol">...as if designed by a cat</div>
+                                <div class="symbol">...as if it were a silent film</div>
+                                <div class="symbol">...with a spooky atmosphere</div>
+                                <div class="symbol">...with a cyberpunk aesthetic</div>
+                                <div class="symbol">...in the style of a brightly colored cartoon</div>
+                                <div class="symbol">...in an art-deco style</div>
+                                <div class="symbol">...as if everything is happening underwater</div>
+                                <div class="symbol">...set in a space station</div>
+                                <div class="symbol">...in the style of a pirate adventure</div>
+                                <div class="symbol">...set in a futuristic cyberpunk city</div>
+                                <div class="symbol">...with cozy, rustic cottage-core aesthetic</div>
+                                <div class="symbol">...set in a gritty, dark, gothic horror novel</div>
+                                <div class="symbol">...that feels like a groovy 1970s disco party</div>
+                                <div class="symbol">...with a brutalist, concrete-heavy aesthetic</div>
+                                <div class="symbol">...with a high fantasy theme</div>
+                                <div class="symbol">...as a hand-drawn comic book</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Twist/Feature Slot -->
+                    <div class="slot-column">
+                        <div class="slot-header">Twist/<br>Feature</div>
+                        <div class="slot-window">
+                            <div class="reel" id="reel3">
+                                <div class="symbol">The output must be a haiku</div>
+                                <div class="symbol">It's a bored, sarcastic teenager</div>
+                                <div class="symbol">Can only communicate through riddles</div>
+                                <div class="symbol">Must integrate an as many emojis as possible</div>
+                                <div class="symbol">Only works on Tuesdays</div>
+                                <div class="symbol">Randomly changes it's color scheme</div>
+                                <div class="symbol">Cannot use the letter "e"</div>
+                                <div class="symbol">Must accept voice input</div>
+                                <div class="symbol">Must use a sound effect</div>
+                                <div class="symbol">Output must be a palindrome</div>
+                                <div class="symbol">Acts like an over-the-top 1980s aerobics instructor</div>
+                                <div class="symbol">Must include a secret level</div>
+                                <div class="symbol">Is overly enthusiastic about everything</div>
+                                <div class="symbol">Is designed for left-handed users</div>
+                                <div class="symbol">The user must hum a tune to start it</div>
+                                <div class="symbol">Only accepts input that is a perfect square number</div>
+                                <div class="symbol">Output must be in all caps</div>
+                                <div class="symbol">Must include a countdown timer that serves no apparent purpose</div>
+                                <div class="symbol">User must answer a random riddle problem before every interaction</div>
+                                <div class="symbol">Changes its behavior based on the time of day</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <div class="lever-container">
+                    <div class="lever" id="lever">
+                        <div class="lever-handle"></div>
+                        <div class="lever-ball"></div>
+                    </div>
+                </div>
+                <button class="spin-button" id="spinButton">SPIN</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Modal Backdrop -->
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+
+    <!-- Modal Dialog -->
+    <div class="modal-dialog" id="resultModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body" id="resultDisplay"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
